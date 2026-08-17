@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gnucashtools"
+version = "1.1.0"
+description = "Generate financial reports directly from GnuCash XML data files, without needing GnuCash installed."
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [
+    { name = "Mauro Leiva" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "pandas>=2.0",
+    "xlsxwriter>=3.0",
+    "python-dateutil>=2.9",
+]
+
+[project.urls]
+Homepage = "https://github.com/leivamauro-netizen/GnuCashTools"
+
+# ---------------------------------------------------------------------------
+# Console commands: after `pip install -e .` these become runnable from any
+# terminal, from any directory, without touching PYTHONPATH.
+# ---------------------------------------------------------------------------
+[project.scripts]
+gnucash-accounts-report = "gnucash_reports.accounts_report:main"
+gnucash-portfolio-report = "gnucash_reports.portfolio_report:main"
+
+# ---------------------------------------------------------------------------
+# Only the 3 real code packages are installed. The repo root's own __init__.py
+# and config_data/ (personal config + data files, already in .gitignore) are
+# intentionally left out of the installable package.
+# ---------------------------------------------------------------------------
+[tool.setuptools]
+packages = ["common_functions", "gnucashxml", "gnucash_reports"]

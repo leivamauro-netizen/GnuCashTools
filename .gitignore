@@ -1,0 +1,41 @@
+# Personal configuration (contains local paths and sensitive data)
+config.json
+
+# GnuCash data files (financial data — do not publish)
+*.gnucash
+*.gnucash.tmp
+*.gnucash.lock
+*.gnucash.LCK
+
+# Holidays calendar: public bank-holiday dates, not personal — intentionally NOT ignored,
+# it ships as a working sample so the repo works out of the box.
+# (If you personalize it with non-public data, ignore it yourself.)
+
+# Personal watch list (reveals your actual portfolio holdings/tickers) — not read by any
+# script in this repo today, kept out of version control as a precaution.
+config_data/watch_list.csv
+
+# Generated report output
+reports/
+*.xlsx
+*.html
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.idea/
+.vscode/
+*.swp

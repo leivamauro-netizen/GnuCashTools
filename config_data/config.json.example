@@ -1,0 +1,5 @@
+{
+    "gnucash_file": "/path/to/your/file.gnucash",
+    "reports_folder": "/path/to/your/reports/folder",
+    "holidays_file": "/path/to/your/config_data/holidays.csv"
+}
